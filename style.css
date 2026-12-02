@@ -1,0 +1,246 @@
+:root {
+    --background-color: #6fb3d8;
+    --primary-color: #f97561;
+    --heading-color: #303031;
+    --text-color: #474747;
+}
+
+* {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100dvh;
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+}
+.navbar {
+    margin-top: 2vh;
+    background-color: white;
+    padding: 10px 6%;
+    height: 10dvh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    column-gap: 20px;
+    padding: 0;
+    margin: 0;
+    color: var(--heading-color);
+}
+
+li {
+    cursor: pointer;
+}
+
+.username {
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+
+}
+
+.container {
+    flex: 1;
+    min-height: 0;
+    padding: 3% 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 5vw;
+}
+.left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.greeting {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--heading-color);
+}
+
+.shortgreet {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+.laundry{
+    color: white;
+}
+button {
+    border: none;
+    border-radius: 15px;
+    width: 250px;
+    max-width: 100%;
+    height: 60px;
+    margin-top: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: transform 0.8s ease;
+}
+
+button:hover {
+    transform: scale(1.1) rotateZ(-5deg);
+   
+}
+.right {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+img {
+    width: 100%;
+    max-height: 65dvh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 10px 4%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    ul {
+        font-size: 13px;
+        column-gap: 15px;
+    }
+
+    .username {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .container {
+        padding: 3% 4%;
+        column-gap: 4vw;
+    }
+
+    .left {
+        width: 52%;
+    }
+
+    .right {
+        width: 44%;
+    }
+
+    .greeting {
+        font-size: 30px;
+    }
+
+    .shortgreet {
+        font-size: 14px;
+    }
+
+    button {
+        width: 220px;
+        height: 55px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 9dvh;
+        padding: 10px 4%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    ul {
+        display: none;
+    }
+
+    .navbar > div:nth-child(2) {
+        display: none;
+    }
+
+    .username {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .container {
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 2dvh 4%;
+        gap: 2dvh;
+    }
+
+    .left {
+        width: 100%;
+        align-items: flex-start;
+        text-align: left;
+        row-gap: 5px;
+    }
+
+    .greeting {
+        font-size: clamp(20px, 3.8dvh, 29px);
+        line-height: 1.2;
+    }
+
+    .shortgreet {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    button {
+        width: 65vw;
+        height: 7dvh;
+        margin-top: 10px;
+        border-radius: 15px;
+    }
+
+    .right {
+        width: 100%;
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    img {
+        width: 80%;
+        height: 100%;
+        max-height: 36dvh;
+        object-fit: contain;
+    }
+}
+    
